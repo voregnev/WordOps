@@ -1338,6 +1338,8 @@ def pre_stack(self):
             if (WOVar.wo_platform_codename == 'focal' or
                 WOVar.wo_platform_codename == 'buster' or
                 WOVar.wo_platform_codename == 'jammy' or
+                WOVar.wo_platform_codename == 'noble' or
+                WOVar.wo_platform_codename == 'questing' or
                     WOVar.wo_platform_codename == 'bullseye' or
                     WOVar.wo_platform_codename == 'bookworm'):
                 try:

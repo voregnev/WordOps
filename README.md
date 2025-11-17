@@ -63,6 +63,7 @@
 
 #### Also compatible
 
+-   Ubuntu 25.10 (Questing Quokka) - interim release
 -   Debian 11 (Bullseye)
 -   Debian 12 (Bookworm)
 
